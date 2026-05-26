@@ -43,9 +43,22 @@ pip install torch
 
 ## 引用
 
-预印本或正式期刊版本公开后，本仓库将更新引用信息。
+arXiv 预印本已上线：[arXiv:2605.25099](https://arxiv.org/abs/2605.25099)。
 
-如果本仓库对你的研究有帮助，欢迎在论文信息公开后引用相应工作。
+如果本仓库对你的研究有帮助，欢迎引用：
+
+```bibtex
+@misc{zhang2026cspmnet,
+  title={CSPMNet: Pareto-Efficient Automatic Modulation Classification With Learnable Complex Subband Phase Motion},
+  author={Ruixiang Zhang and Zinan Zhou and Yezhuo Zhang and Guangyu Li and Xuanpeng Li},
+  year={2026},
+  eprint={2605.25099},
+  archivePrefix={arXiv},
+  primaryClass={eess.SP},
+  doi={10.48550/arXiv.2605.25099},
+  url={https://arxiv.org/abs/2605.25099}
+}
+```
 
 ## 联系方式
 
