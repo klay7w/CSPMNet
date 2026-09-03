@@ -48,16 +48,16 @@ The arXiv preprint is available at [arXiv:2605.25099](https://arxiv.org/abs/2605
 If this repository helps your research, please cite:
 
 ```bibtex
-@misc{zhang2026cspmnet,
-  title={CSPMNet: Pareto-Efficient Automatic Modulation Classification With Learnable Complex Subband Phase Motion},
-  author={Ruixiang Zhang and Zinan Zhou and Yezhuo Zhang and Guangyu Li and Xuanpeng Li},
+@ARTICLE{11675842,
+  author={Zhang, Ruixiang and Zhou, Zinan and Zhang, Yezhuo and Li, Guangyu and Li, Xuanpeng},
+  journal={IEEE Wireless Communications Letters}, 
+  title={CSPMNet: Pareto-Efficient Automatic Modulation Classification With Learnable Complex Subband Phase Motion}, 
   year={2026},
-  eprint={2605.25099},
-  archivePrefix={arXiv},
-  primaryClass={eess.SP},
-  doi={10.48550/arXiv.2605.25099},
-  url={https://arxiv.org/abs/2605.25099}
-}
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Modeling;Modulation;Signal to noise ratio;Accuracy;Sequences;Sequential analysis;Filtering;Filters;Learning (artificial intelligence);Labeling;Automatic modulation classification;complex convolution;cognitive radio;lightweight neural networks},
+  doi={10.1109/LWC.2026.3729758}}
 ```
 
 ## Contact
