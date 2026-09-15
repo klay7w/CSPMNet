@@ -53,9 +53,9 @@ If this repository helps your research, please cite:
   journal={IEEE Wireless Communications Letters}, 
   title={CSPMNet: Pareto-Efficient Automatic Modulation Classification With Learnable Complex Subband Phase Motion}, 
   year={2026},
-  volume={},
+  volume={15},
   number={},
-  pages={1-1},
+  pages={5125-5129},
   keywords={Modeling;Modulation;Signal to noise ratio;Accuracy;Sequences;Sequential analysis;Filtering;Filters;Learning (artificial intelligence);Labeling;Automatic modulation classification;complex convolution;cognitive radio;lightweight neural networks},
   doi={10.1109/LWC.2026.3729758}}
 ```
